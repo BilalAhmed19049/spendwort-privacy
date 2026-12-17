@@ -43,7 +43,7 @@
 <main>
   <p class="app">Spendwort</p>
   <h1>Privacy Policy</h1>
-  <p class="date">Effective 8 December 2026</p>
+  <p class="date">Effective 15 December 2026</p>
 
   <div class="summary">
     <strong>In short:</strong> Spendwort keeps your money data on your phone.
@@ -53,8 +53,8 @@
         is given to advertisers.</li>
       <li>The free version shows ads from Google AdMob, which uses your phone's advertising ID. Spendwort
         Pro, a one-time purchase through Google Play, removes them.</li>
-      <li>The app goes online to download public exchange rates, to show ads in the free version and to check
-        a Pro purchase with Google Play. On Android, Google's on-device text reader also sends Google
+      <li>The app goes online to download public exchange rates, to show ads in the free version, to check
+        a Pro purchase with Google Play and to send us a report when it crashes. On Android, Google's on-device text reader also sends Google
         technical diagnostics when you scan a receipt (explained below).</li>
     </ul>
   </div>
@@ -100,7 +100,9 @@
     sent to us or anyone else.</p>
   <ul>
     <li><strong>On iPhone</strong>, Apple's built-in Vision framework reads the text on the device.</li>
-    <li><strong>On Android</strong>, Google's ML Kit text recognition reads the text on the device. To
+    <li><strong>On Android</strong>, when you take a photo, Google's document scanner (part of Google Play
+      services) first finds the receipt's edges, crops and straightens it, on the device. Google's ML Kit
+      text recognition, also provided by Google Play services, then reads the text on the device. To
       maintain and improve ML Kit, Google's library sends Google technical diagnostics: your device's
       manufacturer, model and Android version, the app's package name and version, a per-installation
       identifier that Google says is not intended to identify you or your device, and performance data
@@ -152,6 +154,23 @@
     price and date. The app asks Google Play whether your Google account owns Pro, so Pro comes back on a
     new phone with the same account and turns off if a purchase is refunded.</p>
 
+  <h3>Crash reports</h3>
+  <p>When the app crashes or hits an error it can't recover from, it sends a crash report to Firebase
+    Crashlytics, a Google service we use to find and fix bugs. A report contains:</p>
+  <ul>
+    <li>where in Spendwort's code the problem happened (the stack trace) and the error;</li>
+    <li>device and app information: the phone's manufacturer and model, operating system and version,
+      free memory and storage, orientation, whether the phone is rooted or jailbroken, and the app's
+      version;</li>
+    <li>a random identifier for this installation of the app, so we can tell how many people a crash
+      affects. It is created by Crashlytics and is not your advertising ID.</li>
+  </ul>
+  <p>Reports never include your entries, amounts, names, notes, receipts, settings or anything else you put
+    in the app. Google processes them for us under the
+    <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>
+    and keeps them for 90 days. Read more in
+    <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
+
   <h3>Files you export</h3>
   <p>CSV exports and backup files go only where you send them, such as Files, Google Drive, iCloud Drive or
     email. We never receive them. You can protect a backup with a password, in which case it is encrypted
@@ -172,8 +191,8 @@
       server sends it.</li>
     <li><strong>Face ID, Touch ID or fingerprint:</strong> for the optional app lock. Your phone checks
       them; Spendwort never sees or stores your face, fingerprint or passcode.</li>
-    <li><strong>Internet:</strong> for exchange rates, ads in the free version and checking a Pro purchase,
-      as described above.</li>
+    <li><strong>Internet:</strong> for exchange rates, ads in the free version, checking a Pro purchase and
+      crash reports, as described above.</li>
     <li><strong>Advertising ID (Android):</strong> lets Google's ad service read your phone's advertising ID
       in the free version. You can reset or delete it in your phone's settings.</li>
     <li><strong>Google Play billing (Android):</strong> lets you buy Spendwort Pro through Google Play.</li>
@@ -205,15 +224,16 @@
       from other apps.</li>
     <li>You can turn on the app lock, which asks for your phone's Face ID, fingerprint or passcode, and
       hides amounts on widgets.</li>
-    <li>Exchange rates, ads and Google Play purchases go over encrypted HTTPS connections.</li>
+    <li>Exchange rates, ads, Google Play purchases and crash reports go over encrypted HTTPS
+      connections.</li>
     <li>Backups can be encrypted with your password.</li>
   </ul>
   <p>No method of storage is perfectly secure, so we recommend keeping a screen lock on your phone.</p>
 
   <h2>Children</h2>
   <p>Spendwort is a money-management tool for adults and is not directed at children. We don't knowingly
-    collect personal information from children, and the app sends no personal information to us at
-    all.</p>
+    collect personal information from children. The only thing the app sends us is the crash reports
+    described above.</p>
 
   <h2>App stores</h2>
   <p>Google Play and the App Store handle downloads and updates, and may collect information such as crash
@@ -227,7 +247,7 @@
   <p>Bilal Ahmed, developer of Spendwort<br>
     Email: <a href="mailto:bilalahmed150162@gmail.com">bilalahmed150162@gmail.com</a></p>
 
-  <footer>Spendwort Privacy Policy · Effective 8 December 2026</footer>
+  <footer>Spendwort Privacy Policy · Effective 15 December 2026</footer>
 </main>
 </body>
 </html>
